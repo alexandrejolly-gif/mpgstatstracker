@@ -1,0 +1,8 @@
+node_modules/
+*.xlsx
+*.png
+recon-api-*.json
+recon-api-*.html
+recon-summary.json
+recon-page.html
+raw-api-response.json

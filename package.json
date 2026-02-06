@@ -1,0 +1,22 @@
+{
+  "name": "mpgstatstracker",
+  "version": "1.0.0",
+  "description": "Scraper for MPGStats Ligue 1 player statistics, exports to Excel",
+  "main": "scrape.js",
+  "scripts": {
+    "recon": "node recon.js",
+    "scrape": "node scrape.js",
+    "start": "node scrape.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41362/git/alexandrejolly-gif/mpgstatstracker"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer-core": "^24.37.2",
+    "xlsx": "^0.18.5"
+  }
+}
